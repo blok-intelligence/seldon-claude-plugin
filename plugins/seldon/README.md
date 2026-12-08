@@ -48,10 +48,10 @@ value is shown once.
 
 ```text
 /plugin marketplace add blok-intelligence/seldon-claude-plugin
-/plugin install seldon@seldon
+/plugin install wren@seldon
 ```
 
-The install prompts for the key with masked input. Run `/plugin configure seldon@seldon` any time to
+The install prompts for the key with masked input. Run `/plugin configure wren@seldon` any time to
 change it. `/mcp` should then list `seldon` as connected.
 
 | Option | Required | Default |
@@ -96,7 +96,7 @@ What did experiment <id> find, and what should I fix first?
 
 `claude mcp list` showing **✔ Connected is not proof your key is valid.** The server accepts the
 connection whenever a key header is present and only checks it when a tool actually runs, so a wrong
-key looks connected and then fails on every call. Re-enter it with `/plugin configure seldon@seldon`
+key looks connected and then fails on every call. Re-enter it with `/plugin configure wren@seldon`
 and check the key has not been revoked under **Settings → API keys**.
 
 Ids are tenant-scoped: an id you do not own returns "not found" rather than a permission error.

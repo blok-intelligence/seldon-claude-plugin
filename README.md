@@ -15,17 +15,17 @@ In Claude Code:
 
 ```text
 /plugin marketplace add blok-intelligence/seldon-claude-plugin
-/plugin install seldon@seldon
+/plugin install wren@seldon
 ```
 
 The install prompts for your API key with masked input. Nothing to export and nothing to edit: Claude
 Code stores it in your OS keychain (macOS) or `~/.claude/.credentials.json` (elsewhere), never in a
-settings file and never in this repository. Run `/plugin configure seldon@seldon` any time to change it.
+settings file and never in this repository. Run `/plugin configure wren@seldon` any time to change it.
 
 To script the install instead:
 
 ```bash
-claude plugin install seldon@seldon --config api_key=seldon_your_api_key
+claude plugin install wren@seldon --config api_key=seldon_your_api_key
 ```
 
 `/mcp` should then list `seldon` as connected.
@@ -113,7 +113,7 @@ stores them encrypted server-side and only ever returns a masked preview afterwa
 connection whenever a key header is present and only checks it when a tool actually runs, so a wrong
 key looks connected and then fails on every call.
 
-Re-enter it with `/plugin configure seldon@seldon`, and check the key has not been revoked in
+Re-enter it with `/plugin configure wren@seldon`, and check the key has not been revoked in
 **Settings → API keys**.
 
 Keys are tenant-scoped: an id you do not own returns "not found" rather than a permission error, so it
