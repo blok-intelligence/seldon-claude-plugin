@@ -1,6 +1,9 @@
-# Seldon
+# Wren by Seldon
 
 Run AI personas against your live product to find what breaks and why — from inside your agent.
+
+Wren is [Seldon](https://www.seldon.com)'s plugin for Claude Code. Seldon is the product the
+tools talk to; Wren is how your agent reaches it.
 
 Seldon drives real browser sessions against a URL you own. It answers three different questions, and
 picking the right one matters more than anything else: **QA baselines** tell you whether a flow is

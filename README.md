@@ -1,6 +1,8 @@
-# Seldon for Claude Code
+# Wren by Seldon
 
 Run AI personas against your live product to find what breaks and why — from inside your agent.
+
+Wren is [Seldon](https://www.seldon.com)'s plugin for Claude Code, installed as `wren@seldon`.
 
 This repo is a [Claude Code plugin marketplace](https://code.claude.com/docs/en/plugin-marketplaces).
 It contains connection config and skills only; the Seldon MCP server itself is hosted, so there is
